@@ -28,6 +28,11 @@ redirect_from:
   [DOI: 10.1109/ICHI69079.2026.00016](https://doi.org/10.1109/ICHI69079.2026.00016){:target="_blank"}
   {:target="_blank"}
 
+### Doctoral Dissertation
+- **Lucas, M.M.** (2026). 
+  A Framework for Fair and Robust Clinical Risk Prediction through Collaborative Learning and Localized Uncertainty Quantification. *Doctoral dissertation, Drexel University*.
+  [DOI: 10.17918/00011542](https://doi.org/10.17918/00011542){:target="_blank"}
+
 ### Preprints
 - Lubken, J., **Lucas, M.M.**, Sethuraman, S., & Fuchs, B.D. (2026).
   Measuring Systems Frailty in LLM-Based Clinical Tools: A Label-Free Framework for Detecting Interpretive Instability, Applied to ARDS Factor Extraction.
