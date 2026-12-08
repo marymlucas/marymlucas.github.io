@@ -10,7 +10,7 @@ redirect_from:
 >  [Google Scholar](https://scholar.google.com/citations?user=MM8HfbQAAAAJ&hl=en){:target="_blank"}
 
 ---
-**Jump to:** [2026](#year-2026) · [2025](#year-2025) · [2024](#year-2024) · [2023](#year-2023) · [2022](#year-2022) · [2020](#year-2020) · [Physics](#physics) 
+**Jump to:** [2026](#year-2026) · [2025](#year-2025) · [2024](#year-2024) · [2023](#year-2023) · [2020](#year-2020) · [Physics](#physics) 
 
 ## 2026 {#year-2026}
 
