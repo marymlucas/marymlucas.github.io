@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a Health AI researcher and data scientist whose work focuses on the development, evaluation, and responsible application of artificial intelligence and machine learning in healthcare. I currently work as a Data Science Intern with the University of Pennsylvania Health System (UPHS) Data Science team, within PennDnA at Penn Medicine.
+I am a Health AI researcher and data scientist whose work focuses on the development, evaluation, and responsible application of artificial intelligence and machine learning in healthcare. I currently work as a Senior Data Scientist  with the University of Pennsylvania Health System (UPHS) Data Science team, within PennDnA at Penn Medicine.
 
 I hold a PhD from [Drexel University](https://drexel.edu/cci/){:target="_blank"}’s School of Computer and Information Sciences (formerly the College of Computing and Informatics), where I conducted my doctoral research under the guidance of [Prof Christopher Yang](http://cci.drexel.edu/faculty/cyang/){:target="_blank"} in the Health Informatics research group.
 
@@ -28,6 +28,8 @@ Prior to entering healthcare, I taught undergraduate- and graduate-level physics
 ## Updates
 
 ### 2026
+- December 2026
+  - Joined Penn Medicine, University of Pennsylvania Health System as a Senior Data Scientist in the PennDnA team.
 - October 2026
   - Delivered an invited talk at the Joint [ECOG-ACRIN](https://ecog-acrin.org/){:target="_blank"} - [National Medical Association (NMA)](https://nmanet.org/){:target="_blank"} Advisory Panel session at the ECOG-ACRIN Cancer Research Group Fall 2026 meeting.
 - August 2026

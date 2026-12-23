@@ -18,8 +18,8 @@ Across this work, I am particularly interested in methods that make model limita
 
 ## Current Research & Applied Work
 
-**Data Science Intern** | UPHS Data Science, PennDnA at Penn Medicine | 2026–Present
-  - Contribute to translational and applied AI, machine learning, and data science initiatives, including the development and evaluation of models, systems, and software, with consideration of opportunity, feasibility, and governance.
+**Senior Data Scientist** | Penn Medicine, University of Pennsylvania Health System | 2026–Present
+  - Working on translational and applied AI, machine learning, and data science initiatives, including the development, evaluation, and monitoring of models, systems, and software, with consideration of opportunity, feasibility, and governance.
 
 
 --- 
