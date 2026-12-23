@@ -29,7 +29,7 @@ Prior to entering healthcare, I taught undergraduate- and graduate-level physics
 
 ### 2026
 - December 2026
-  - Joined Penn Medicine, University of Pennsylvania Health System as a Senior Data Scientist in the PennDnA team.
+  - Transitioned to a Senior Data Scientist role within PennDnA at Penn Medicine, University of Pennsylvania Health System.
 - October 2026
   - Delivered an invited talk at the Joint [ECOG-ACRIN](https://ecog-acrin.org/){:target="_blank"} - [National Medical Association (NMA)](https://nmanet.org/){:target="_blank"} Advisory Panel session at the ECOG-ACRIN Cancer Research Group Fall 2026 meeting.
 - August 2026
