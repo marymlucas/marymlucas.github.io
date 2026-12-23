@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a Health AI researcher and data scientist whose work focuses on the development, evaluation, and responsible application of artificial intelligence and machine learning in healthcare. I currently work as a Senior Data Scientist  with the University of Pennsylvania Health System (UPHS) Data Science team, within PennDnA at Penn Medicine.
+I am a Health AI researcher and data scientist whose work focuses on the development, evaluation, and responsible application of artificial intelligence and machine learning in healthcare. I currently work as a Senior Data Scientist at Penn Medicine, University of Pennsylvania Health System.
 
 I hold a PhD from [Drexel University](https://drexel.edu/cci/){:target="_blank"}’s School of Computer and Information Sciences (formerly the College of Computing and Informatics), where I conducted my doctoral research under the guidance of [Prof Christopher Yang](http://cci.drexel.edu/faculty/cyang/){:target="_blank"} in the Health Informatics research group.
 
